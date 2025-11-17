@@ -16,12 +16,12 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
-<body>
+<body class="light-theme">
 
   <!-- start nav -->
   <nav class="navbar navbar-expand-lg">
     <div class="container nav">
-      <img src="images/logo-white.png" alt="" />
+      <img src="images/logo-white.png" alt="" class="logo" />
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
         aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="icone"><i class="fa-solid fa-list icon"></i></span>
@@ -49,6 +49,11 @@
           <li class="nav-item">
             <a class="nav-link" href="#Contact">Contact</a>
           </li>
+          <li class="nav-item">
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
         </ul>
       </div>
     </div>
@@ -64,7 +69,7 @@
             <div>
               <img src="images/slideshow-1.jpg" class="d-block w-100 vh-100" alt="..." />
               <div class="home-caption position-absolute translate-middle top-50 start-50 text-light">
-                <h2 class="text fw-bold text-center col-12">
+                <h2 class="text fw-bold text-center col-12 hero-text">
                   Focused <br />
                   on strategy.
                 </h2>
@@ -75,7 +80,7 @@
         <div class="carousel-item">
           <img src="images/slideshow-2.jpg" class="d-block w-100 vh-100" alt="..." />
           <div class="home-caption position-absolute translate-middle top-50 start-50 text-light">
-            <h2 class="text fw-bold text-center col-12">
+            <h2 class="text fw-bold text-center col-12 hero-text">
               Advanced in <br />
               digital works.
             </h2>
@@ -84,7 +89,7 @@
         <div class="carousel-item">
           <img src="images/slideshow-3.jpg" class="d-block w-100 vh-100" alt="..." />
           <div class="home-caption position-absolute translate-middle top-50 start-50 text-light">
-            <h2 class="text fw-bold text-center col-12">
+            <h2 class="text fw-bold text-center col-12 hero-text">
               We build <br />
               great brands.
             </h2>
@@ -111,7 +116,7 @@
   <!-- start About Us -->
 
   <!-- title -->
-  <div class="title text-center mt-5 col-md-8 col-md-offset-2 col-xs-12">
+  <div class="title text-center mt-5 col-md-8 col-md-offset-2 col-xs-12 section-title" data-section="about">
     <h2 class="col-sm-12">A</h2>
     <h3 class="position-absolute top-50 start-50 translate-middle">
       About Us
@@ -126,7 +131,7 @@
   </p>
   <section id="About">
     <div class="container mt-5">
-      <div class="row">
+      <div class="row about-content">
         <div class="col-md-7 col-xs-12 res-margin">
           <p>
             Pellentesque vel elit egestas, pretium est ac, convallis orci.
@@ -199,7 +204,7 @@
   <!-- end About Us -->
 
   <!-- start Our Team  -->
-  <div class="title text-center mt-5 col-md-8 col-md-offset-2 col-xs-12">
+  <div class="title text-center mt-5 col-md-8 col-md-offset-2 col-xs-12 section-title" data-section="team">
     <h2 class="col-sm-12">O</h2>
     <h3 class="position-absolute top-50 start-50 translate-middle">
       Our Team
@@ -212,9 +217,9 @@
   </p>
   <section id="Team">
     <div class="container">
-      <div class="row">
+      <div class="row team-members">
         <div class="col-md-3">
-          <div class="team-member ">
+          <div class="team-member team-card">
             <div class="team-image">
               <img src="images/member-1.jpg" alt="" />
               <div class="team-layer">
@@ -235,7 +240,7 @@
           </div>
         </div>
         <div class="col-md-3">
-          <div class="team-member ">
+          <div class="team-member team-card">
             <div class="team-image">
               <img src="images/member-2.jpg" alt="" />
               <div class="team-layer">
@@ -255,7 +260,7 @@
           </div>
         </div>
         <div class="col-md-3">
-          <div class="team-member ">
+          <div class="team-member team-card">
             <div class="team-image">
               <img src="images/member-3.jpg" alt="" />
               <div class="team-layer">
@@ -275,7 +280,7 @@
           </div>
         </div>
         <div class="col-md-3">
-          <div class="team-member ">
+          <div class="team-member team-card">
             <div class="team-image">
               <img src="images/member-4.jpg" alt="" />
               <div class="team-layer">
@@ -310,7 +315,7 @@
 
   <!-- Start Services -->
   <section id="Services">
-    <div class="title text-center mt-5 col-md-8 col-md-offset-2 col-xs-12">
+    <div class="title text-center mt-5 col-md-8 col-md-offset-2 col-xs-12 section-title" data-section="services">
       <h2 class="col-sm-12">S</h2>
       <h3 class="position-absolute top-50 start-50 translate-middle">
         Services
@@ -324,8 +329,8 @@
 
     </p>
     <div class="container">
-      <div class="row">
-        <div class="services-title fs-4 col-md-4">
+      <div class="row services-grid">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-laptop text-danger me-3 "></i>
@@ -338,7 +343,7 @@
             </div>
           </div>
         </div>
-        <div class="services-title fs-4 col-md-4">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-pen-ruler text-danger me-3 "></i>
@@ -352,7 +357,7 @@
             </div>
           </div>
         </div>
-        <div class="services-title fs-4 col-md-4">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-flag text-danger me-3 "></i>
@@ -367,8 +372,8 @@
           </div>
         </div>
       </div>
-      <div class="row">
-        <div class="services-title fs-4 col-md-4">
+      <div class="row services-grid">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-address-card text-danger me-3 "></i>
@@ -381,7 +386,7 @@
             </div>
           </div>
         </div>
-        <div class="services-title fs-4 col-md-4">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-gear text-danger me-3 "></i>
@@ -394,7 +399,7 @@
             </div>
           </div>
         </div>
-        <div class="services-title fs-4 col-md-4">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-palette text-danger me-3 "></i>
@@ -410,8 +415,8 @@
           </div>
         </div>
       </div>
-      <div class="row">
-        <div class="services-title fs-4 col-md-4">
+      <div class="row services-grid">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-headphones-simple text-danger me-3 "></i>
@@ -425,7 +430,7 @@
             </div>
           </div>
         </div>
-        <div class="services-title fs-4 col-md-4">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-file-lines text-danger me-3 "></i>
@@ -438,7 +443,7 @@
             </div>
           </div>
         </div>
-        <div class="services-title fs-4 col-md-4">
+        <div class="services-title fs-4 col-md-4 service-item">
           <div class="row">
             <div class="col-md-1">
               <i class="fa-solid fa-video text-danger me-3 "></i>
